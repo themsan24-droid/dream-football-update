@@ -1,0 +1,12 @@
+LOWu1sq4MQZm6ZmID95DlciQleYNGLEPu4ZwiDE7rWBSzBC7ySYVM+OYi7KynxRzV3naNcEglQf+78DzQdj2y6kr+yRbVg67hKZI8wlyl4l2jh0dSxspOTAiwILNOOjzvNy6zscgGTf0kCgQkFj5JjFqZ366EYXUSAukIY9Jlon1CvSemzBe/z8rrCVyLqAsyKSfYAIxiURxbAE4hXUhsPG/hSSml7PMq1ykC+0RdSrdyATVpMT8mtl8iUcSVt+SzsD8dy6afC4Q6A1luXmpMKM+tXgulzXTzTaALUe0cgyKSnskxTwc3KqzxOnImTlePa3m5/VGz/VlZmY8eEIVJQ==
+{
+ "serial": 202612310831,
+ "page": "3dbc538c",
+ "needs": 21,
+ "file": "game-202612310831.bin",
+ "size": 5301473,
+ "sha256": "19543927d51f626833036cb7994f3f8f92e5687fd93ad80c6121bf8b7bef2fe3",
+ "to": {
+  "36568d0064a7ec1b": "BBSbbgI3SAFLCKxjEBHUjB0VJHLszDgdhhboZETH7yG8sy7Ss+U/8yBh7nKN980hSnUtCntcMbr6YknU6XFeutA2aaBdqnAoFoWxCxDfLCueTUuften9xMP48gGL54uN2ya9QqeMkd1GTY8EiBE0SIefo60/Xpnrsz3NA6g="
+ }
+}
